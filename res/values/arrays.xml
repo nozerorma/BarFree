@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="xposedscope">
+    <item>com.gemnium.browser</item>
+    <item>com.android.chrome</item>
+    <item>com.brave.browser</item>
+    <item>app.vanadium.browser</item>
+    <item>com.vivaldi.browser</item>
+    <item>com.microsoft.emmx</item>
+  </string-array>
+</resources>
